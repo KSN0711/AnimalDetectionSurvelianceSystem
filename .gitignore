@@ -1,0 +1,19 @@
+# .gitignore
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Secret configuration file
+config.py
+
+# Generated images from detection
+detected_animal.jpg
+
+# MediaPipe model file (it's large and should be downloaded, not stored in Git)
+*.tflite
+
+# Virtual environment folders
+.venv/
+venv/
+env/
